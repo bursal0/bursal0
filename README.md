@@ -100,6 +100,22 @@ robotics_math:    [inverse kinematics, SVD, damped least squares, Levenberg–Ma
 <p>⭐ <b>Deployed full-stack</b> · <a href="https://songrecommendation-production.up.railway.app/">live ↗</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bursal0/drone-swarm-network"><img src="assets/drone-network.webp" width="100%" alt="📡 Drone Swarm over the Network"></a>
+<h3><a href="https://github.com/bursal0/drone-swarm-network">📡 Drone Swarm over the Network</a></h3>
+<p>A light show flown by ~190 C processes: every drone is its own process, steered by its captain over a lossy UDP radio. Moves are promises confirmed by the next request, so lost or duplicated datagrams can never make two drones meet. Spares replace lost drones, standby captains take over dead zones, and a live web viewer steers the show.</p>
+<p><code>C</code> <code>TCP</code> <code>UDP</code> <code>pthreads</code> <code>Server-Sent Events</code></p>
+<p>⭐ <b>184 performer processes · 20 % packet loss · captain killed mid-show · 0 collisions</b></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bursal0/drone-swarm-choreographer"><img src="assets/drone-swarm.webp" width="100%" alt="🌈 Drone Swarm Choreographer"></a>
+<h3><a href="https://github.com/bursal0/drone-swarm-choreographer">🌈 Drone Swarm Choreographer</a></h3>
+<p>The same show on one machine: a beat clock, a planner behind a bounded work queue and per-beat collision and speed audits, over named pipes, a lock-free shared-memory bus (seqlock) and recordings. A watchdog hands a dead captain's zone to a standby; no thread ever holds two locks.</p>
+<p><code>C</code> <code>POSIX IPC</code> <code>shared memory</code> <code>SDL2</code></p>
+<p>⭐ <b>184 drones · 0 torn frames · 70/70 show tests</b></p>
+</td>
+</tr>
 </table>
 
 ## 🧩 More projects
@@ -117,6 +133,7 @@ robotics_math:    [inverse kinematics, SVD, damped least squares, Levenberg–Ma
 <td width="50%" valign="top">
 
 #### ⚙️ Systems Programming (C / POSIX)
+- **[drone-swarm-network](https://github.com/bursal0/drone-swarm-network)** — the show across machines: TCP to the center, a lossy UDP radio to ~190 performer processes, confirmed moves, spares, standby captains and a live web viewer with a control panel
 - **[drone-swarm-choreographer](https://github.com/bursal0/drone-swarm-choreographer)** — a 184-drone light show run by cooperating processes over FIFOs, **lock-free shared memory** (seqlock) and recordings: beat clock, per-beat collision and speed audits, watchdog with standby takeover, SDL2 viewer
 - **[air-gapped-agency](https://github.com/bursal0/air-gapped-agency)** — fault-tolerant multi-agent orchestration without networking: fork/exec supervision, `FD_CLOEXEC` handshakes, atomic publishing, file-mailbox IPC, crash recovery
 - **[mining-robot](https://github.com/bursal0/mining-robot)** — autonomous exploration with BFS and **risk-weighted Dijkstra** planning, function-pointer policies, SDL2 renderer
@@ -182,7 +199,7 @@ An enterprise data platform that turns a company's CRM and help desk into **perm
 <td width="50%" valign="top">
 
 #### 🐧 Low-level systems *(in progress / coursework)*
-- **[Autonomous drone-swarm choreography](https://github.com/bursal0/drone-swarm-choreographer):** independent processes that coordinate a show over a common channel API across **FIFOs, shared memory and files**, later **TCP/UDP across machines**, with per-beat collision and speed safety audits and a live SDL2 viewer
+- **Autonomous drone-swarm choreography** ([one machine](https://github.com/bursal0/drone-swarm-choreographer) · [across the network](https://github.com/bursal0/drone-swarm-network)): independent processes that coordinate a show over one channel API across **FIFOs, shared memory and files**, then **TCP and a lossy UDP radio**, with per-beat collision and speed safety audits and live SDL2 and web viewers
 - **Linux kernel modules:** a thread monitor exposed through `/proc` and a kernel-space drone simulation
 
 </td>
