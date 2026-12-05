@@ -56,9 +56,9 @@ robotics_math:    [inverse kinematics, SVD, damped least squares, Levenberg–Ma
 <td width="50%" valign="top">
 <a href="https://github.com/bursal0/robot-ik-singularity-lab"><img src="assets/ik-lab.webp" width="100%" alt="🦾 Robot IK Singularity Lab"></a>
 <h3><a href="https://github.com/bursal0/robot-ik-singularity-lab">🦾 Robot IK Singularity Lab</a></h3>
-<p>Numerically stable inverse kinematics near kinematic singularities — convergence proofs, adaptive SV &amp; Levenberg–Marquardt damping, paired-bootstrap statistics and an interactive rover simulator. Next stop: real rovers.</p>
-<p><code>JAX</code> <code>GPU</code> <code>NumPy</code> <code>JavaScript</code></p>
-<p>⭐ <b>320k GPU solves · 508× faster than NumPy · 1026/1026 cross-validated</b> · <a href="https://bursal0.github.io/robot-ik-singularity-lab/">live ↗</a></p>
+<p>Numerically stable inverse kinematics near kinematic singularities — convergence proofs, adaptive SV &amp; Levenberg–Marquardt damping, a float32 microcontroller precision study and an interactive rover simulator with a build-your-own-rover workshop. Next stop: real rovers.</p>
+<p><code>JAX</code> <code>GPU</code> <code>NumPy</code> <code>JavaScript</code> <code>Embedded</code></p>
+<p>⭐ <b>320k GPU solves · 1,183× faster than NumPy · 1026 + 64 tests passing</b> · <a href="https://bursal0.github.io/robot-ik-singularity-lab/">live ↗</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/bursal0/agenith-agent"><img src="assets/agenith.webp" width="100%" alt="🧠 Agenith — Modular AI Agent"></a>
