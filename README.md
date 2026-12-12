@@ -19,7 +19,7 @@ and I go all the way down the stack to **C, Linux kernels, FPGAs and autonomous 
 ai_engineering:   [LLM agents, multi-agent orchestration, tool routing, MCP servers, RAG, reranking]
 enterprise_ai:    [Google Agentspace, Vertex AI, Gemini, OpenAI GPT, Anthropic Claude, MCP servers, company-specific agents, CRM automation]
 voice_ai:         [AI phone agents, conversational voice bots, ElevenLabs speech synthesis, real-time dialogue]
-machine_learning: [PyTorch, JAX (vmap/jit on GPU), transfer learning, CNNs, gradient boosting, model serving]
+machine_learning: [PyTorch, JAX (vmap/jit on GPU), transfer learning, CNNs, sensor time series & HAR, domain adaptation, gradient boosting, model serving]
 full_stack:       [FastAPI, Flask, TypeScript, Cloudflare Workers/D1/R2, serverless, motion-heavy web]
 systems:          [C, POSIX processes & IPC, shells, Linux kernel modules]
 hardware:         [FPGA digital design, Raspberry Pi, embedded C, rovers, drones, autonomous navigation]
@@ -52,6 +52,15 @@ robotics_math:    [inverse kinematics, SVD, damped least squares, Levenberg–Ma
 ## 🌟 Showcase
 
 <table>
+<tr>
+<td colspan="2" valign="top" align="center">
+<a href="https://github.com/bursal0/OrientHAR"><img src="assets/orienthar.webp" width="80%" alt="📱 OrientHAR"></a>
+<h3><a href="https://github.com/bursal0/OrientHAR">📱 OrientHAR — Real-time activity recognition from a live iPhone</a></h3>
+<p>A 1D-CNN that recognises walking, stairs, sitting, standing and lying from a phone streaming accelerometer + gyroscope over WebSocket. A model trained on a belt-worn Android collapsed on pocket-worn iPhones (F1 0.07), so it learns the phone's orientation from a few seconds of walking, trains jointly on UCI HAR + MotionSense in a canonical frame and personalises its head from ~4 minutes of a user's data.</p>
+<p><code>PyTorch</code> <code>1D-CNN</code> <code>FastAPI</code> <code>WebSocket</code> <code>Signal processing</code> <code>Domain shift</code></p>
+<p>⭐ <b>F1 0.900 UCI · 0.913 unseen iPhone users · 0.944 personalised · 5 ms inference</b></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/bursal0/robot-ik-singularity-lab"><img src="assets/ik-lab.webp" width="100%" alt="🦾 Robot IK Singularity Lab"></a>
