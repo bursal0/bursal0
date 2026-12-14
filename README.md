@@ -70,11 +70,11 @@ robotics_math:    [inverse kinematics, SVD, damped least squares, Levenberg–Ma
 <p>⭐ <b>320k GPU solves · 1,183× faster than NumPy · 1026 + 64 tests passing</b> · <a href="https://bursal0.github.io/robot-ik-singularity-lab/">live ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/bursal0/agenith-agent"><img src="assets/agenith.webp" width="100%" alt="🧠 Agenith — Modular AI Agent"></a>
-<h3><a href="https://github.com/bursal0/agenith-agent">🧠 Agenith — Modular AI Agent</a></h3>
-<p>Brain → Orchestrator → Tool Registry agent architecture with LLM-driven tool selection, retrieval-grounded PDF QA over FAISS and map-reduce whole-document reasoning.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>Gemini</code> <code>FAISS</code></p>
-<p>⭐ <b>Pluggable tools · grounded answers · quota-free test suite</b></p>
+<a href="https://github.com/bursal0/agenith-agent"><img src="assets/agenith.webp" width="100%" alt="🧠 Agenith — Modular AI Agent &amp; Hybrid RAG"></a>
+<h3><a href="https://github.com/bursal0/agenith-agent">🧠 Agenith — Modular AI Agent &amp; Hybrid RAG</a></h3>
+<p>Brain → Orchestrator → Tool Registry agent with native Gemini tool calling, plus a per-user PDF library searched with hybrid BM25 + FAISS retrieval, Reciprocal Rank Fusion and LLM reranking. Every answer comes with page-level <code>[n]</code> citations and a trace of the steps the agent took, in a full web app with auth, history and a document library.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>Gemini</code> <code>FAISS</code> <code>BM25</code> <code>Docker</code></p>
+<p>⭐ <b>Hybrid search + LLM rerank · cited answers · 120 tests, no API calls</b> · <a href="https://github.com/bursal0/agenith-agent/releases/tag/v1.0.0">v1.0 ↗</a></p>
 </td>
 </tr>
 <tr>
